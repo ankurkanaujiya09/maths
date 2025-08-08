@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Department</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body>
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+  <header>
+    <h1>Department of Mathematics</h1>
+    <nav>
+      <ul id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#faculty">Faculty</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section id="news">
+    <div class="ticker">
+      <p id="newsText">Welcome! Admission for MSc Mathematics is open. | Guest Lecture on Aug 20. | Seminar on Algebraic Topology – Sept 5.</p>
+    </div>
+  </section>
+  <section id="about" class="fade-in">
+    <h2>About Us</h2>
+    <p>The Department of Mathematics aims to promote abstract thinking, logical reasoning, and advanced research in mathematical sciences.</p>
+  </section>
+  <section id="faculty" class="fade-in">
+    <h2>Faculty</h2>
+    <div class="faculty-member" onclick="openModal('Dr. A. Kumar', 'Expert in Algebra and Number Theory.')">
+      <h3>Dr. A. Kumar</h3>
+      <p>Algebra</p>
+    </div>
+    <div class="faculty-member" onclick="openModal('Prof. B. Sharma', 'Specializes in Calculus and Real Analysis.')">
+      <h3>Prof. B. Sharma</h3>
+      <p>Calculus</p>
+    </div>
+  </section>
+  <section id="courses" class="fade-in">
+    <h2>Courses</h2>
+    <button class="accordion">B.Sc Mathematics</button>
+    <div class="panel">
+      <p>Linear Algebra, Calculus, Probability, Real Analysis, Differential Equations</p>
+    </div>
+    <button class="accordion">M.Sc Mathematics</button>
+    <div class="panel">
+      <p>Topology, Abstract Algebra, Functional Analysis, Research Methods</p>
+    </div>
+  </section>
+  <section id="contact" class="fade-in">
+    <h2>Contact Us</h2>
+    <form id="contactForm" onsubmit="return validateForm()">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+  <footer>
+    <p>&copy; 2025 Mathematics Department</p>
+  </footer>
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalContent"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
